@@ -3,8 +3,8 @@
 # PostgreSQL versions to build
 declare -A POSTGRES_VERSIONS=(
     ["19"]="19beta1 19beta1-trixie 19beta1-bookworm"
-    ["18"]="18.4 18 latest 18.4-trixie 18-trixie trixie 18.4-bookworm 18-bookworm bookworm "
-    ["17"]="17.10 17 17.10-trixie 17-trixie 17.10-bookworm 17-bookworm"
+    ["18"]="18.7 18 latest 18.7-trixie 18-trixie trixie 18.7-bookworm 18-bookworm bookworm "
+    ["17"]="17.12 17 17.12-trixie 17-trixie 17.12-bookworm 17-bookworm"
 )
 
 # Function to check if Docker image already exists
