@@ -1,5 +1,5 @@
 # Start with the official PostgreSQL image
-FROM postgres:18
+FROM postgres:19
 
 # Install pgTAP using apt (using PG17 package)
 RUN apt-get update && apt-get install -y \
